@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="app_name">Add Two Numbers</string>
+    <string name="num1">Enter First Number</string>
+    <string name="num2">Enter Second Number</string>
+    <string name="add">ADD</string>
+</resources>

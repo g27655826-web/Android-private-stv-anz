@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">edittext;</string>
+    <string name="action_settings">Settings</string>
+    
+    <string name="labl">enter any string</string>
+    <string name="btnn">show</string>
+    
+
+</resources>
